@@ -1,11 +1,41 @@
 {
   "schema": 1,
   "product": "private-desktop-app",
-  "publishedAt": "2026-12-06T05:59:26Z",
+  "publishedAt": "2026-12-06T07:36:23Z",
   "pins": {
-    "Ouro HX": "v1.3.877"
+    "Ouro HX": "v1.3.879"
+  },
+  "hx": {
+    "installed": 72,
+    "used": 46,
+    "otherControls": 0,
+    "statesRead": 15
   },
   "xray": {
-    "reports": []
+    "reports": [
+      {
+        "tool": "ax-xray",
+        "at": "2026-12-06T07:36:16.874Z",
+        "checker": "1.8.0",
+        "claimSet": {
+          "version": "1.9.0",
+          "hash": "e0cbfaf64431770b5d8f09c5b5f9f403a301cd90deaca36fb135485d7a775f7a"
+        },
+        "surfaces": [
+          "cli"
+        ],
+        "summary": {
+          "claims": 37,
+          "holding": 22,
+          "must": 14,
+          "mustHolding": 12,
+          "checks": {
+            "pass": 1172,
+            "fail": 453,
+            "skip": 87
+          }
+        }
+      }
+    ]
   }
 }
