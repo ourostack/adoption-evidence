@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "product": "private-desktop-app",
-  "publishedAt": "2026-12-16T02:37:32Z",
+  "publishedAt": "2026-12-16T03:42:44Z",
   "pins": {
     "Ouro HX": "v1.3.945"
   },
@@ -15,7 +15,7 @@
     "reports": [
       {
         "tool": "ax-xray",
-        "at": "2026-12-16T02:37:22.568Z",
+        "at": "2026-12-16T03:42:34.013Z",
         "checker": "1.8.0",
         "claimSet": {
           "version": "1.9.0",
@@ -30,9 +30,9 @@
           "must": 14,
           "mustHolding": 13,
           "checks": {
-            "pass": 1578,
-            "fail": 556,
-            "skip": 113
+            "pass": 1587,
+            "fail": 559,
+            "skip": 117
           }
         }
       }
