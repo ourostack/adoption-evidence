@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "product": "private-desktop-app",
-  "publishedAt": "2026-12-29T07:10:26Z",
+  "publishedAt": "2026-12-29T07:34:11Z",
   "pins": {
     "Ouro HX": "v1.3.1287"
   },
@@ -15,7 +15,7 @@
     "reports": [
       {
         "tool": "ax-xray",
-        "at": "2026-12-29T07:10:20.661Z",
+        "at": "2026-12-29T07:34:05.657Z",
         "checker": "1.8.0",
         "claimSet": {
           "version": "1.12.0",
